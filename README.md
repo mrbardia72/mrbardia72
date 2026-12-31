@@ -18,7 +18,7 @@
 - 🛠️ Working with **PostgreSQL, Redis, Neo4j, Docker, Kubernetes, Nginx, Linux, AWS & Vault**
 - ⛓️ Also familiar with **Blockchain** and **Hyperledger Fabric**
 - 💬 Ask me about **Go, databases, Docker, Linux & Nginx**
-- 📫 Reach me at **bardia.backend@gmail.com**
+- 📫 Reach me at **bardia.kazemi2552@gmail.com**
 
 ---
 
